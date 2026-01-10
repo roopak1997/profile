@@ -1,0 +1,96 @@
+.timeline {
+  position: relative;
+}
+
+.timelineLine {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  height: 100vh;
+  width: 6px;
+  background-color: #000 !important;
+  z-index: 0;
+}
+
+:global(.dark) .timelineLine {
+  background-color: #fff !important;
+}
+
+.timelineItem {
+  position: relative;
+}
+
+.timelineCheckpoint {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100% + 2.5rem);
+  z-index: 20;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.timelineDot {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  border-width: 4px;
+}
+
+.timelineDate {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+}
+
+.timelineDateLeft {
+  right: calc(100% + 1rem);
+}
+
+.timelineDateRight {
+  left: calc(100% + 1rem);
+}
+
+.subCard {
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.subCard:hover {
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.subCard::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  top: 20px;
+  width: 8px;
+  height: 2px;
+  background-color: currentColor;
+}
+
+.subExperienceContent {
+  display: grid;
+  overflow: hidden;
+  transition: grid-template-rows 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+.subExperienceContent.expanded {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.subExperienceContent.collapsed {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.subExperienceContent > div {
+  overflow: hidden;
+}

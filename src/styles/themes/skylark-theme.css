@@ -1,0 +1,82 @@
+/* Skylark Drones Theme - https://www.skylarkdrones.com */
+
+.skylark-card {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffa726 100%);
+  border-left: 4px solid #ff6b35;
+  position: relative;
+  overflow: hidden;
+}
+
+.skylark-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 107, 53, 0.1) 0%,
+    transparent 50%,
+    rgba(255, 167, 38, 0.1) 100%
+  );
+  pointer-events: none;
+}
+
+.skylark-card h3,
+.skylark-card p,
+.skylark-card li,
+.skylark-card .text-sm {
+  color: white !important;
+  font-weight: 500;
+}
+
+.skylark-card h3 {
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Sub-experience cards within Skylark card */
+.skylark-card .bg-gray-50,
+.skylark-card .bg-white {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.skylark-card .bg-gray-50 h4,
+.skylark-card .bg-gray-50 p,
+.skylark-card .bg-gray-50 li,
+.skylark-card .bg-gray-50 .text-sm,
+.skylark-card .bg-gray-50 span,
+.skylark-card .bg-white h4,
+.skylark-card .bg-white h5,
+.skylark-card .bg-white p,
+.skylark-card .bg-white li,
+.skylark-card .bg-white .text-sm,
+.skylark-card .bg-white .text-xs,
+.skylark-card .bg-white span {
+  color: #000000 !important;
+}
+
+/* Date badge styling */
+.skylark-card .bg-black {
+  background-color: #ff6b35 !important;
+}
+
+.skylark-card .bg-black .text-white {
+  color: white !important;
+}
+
+/* Hover effect */
+.skylark-card:hover {
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.3);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Logo styling */
+.skylark-card .company-icon {
+  filter: brightness(0) invert(1);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  border-radius: 8px;
+}

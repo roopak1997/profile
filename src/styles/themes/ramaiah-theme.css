@@ -1,0 +1,64 @@
+/* Ramaiah Institute of Technology Theme */
+/* Brand Colors extracted from https://msrit.edu */
+
+:root {
+  /* Ramaiah Institute Brand Colors */
+  --color-ramaiah-orange: #e46a16;
+  --color-ramaiah-pink: #ac3b67;
+  --color-ramaiah-gold: #f9a61a;
+  --color-ramaiah-blue: #17376e;
+}
+
+/* Background Color Utilities */
+.bg-ramaiah-orange {
+  background-color: var(--color-ramaiah-orange);
+}
+
+.bg-ramaiah-pink {
+  background-color: var(--color-ramaiah-pink);
+}
+
+.bg-ramaiah-gold {
+  background-color: var(--color-ramaiah-gold);
+}
+
+.bg-ramaiah-blue {
+  background-color: var(--color-ramaiah-blue);
+}
+
+/* Ramaiah Card Styling */
+.ramaiah-card {
+  background: linear-gradient(135deg, var(--color-ramaiah-orange) 0%, var(--color-ramaiah-pink) 100%);
+  position: relative;
+}
+
+/* Diagonal stripe pattern overlay */
+.ramaiah-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255, 255, 255, 0.05) 10px,
+    rgba(255, 255, 255, 0.05) 20px
+  );
+  pointer-events: none;
+}
+
+/* Ramaiah Title Font - Georgia Italic (matching website) */
+.ramaiah-title {
+  font-family: Georgia, serif !important;
+  font-style: italic !important;
+  font-weight: bold !important;
+  text-transform: none !important;
+}
+
+/* Icon styling for Ramaiah cards */
+.ramaiah-card .company-icon {
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}

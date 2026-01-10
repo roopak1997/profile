@@ -1,0 +1,104 @@
+/* Apple Theme - https://www.apple.com */
+
+.apple-card {
+  background: linear-gradient(135deg, #000000 0%, #1d1d1f 50%, #2c2c2e 100%) !important;
+  border-left: 4px solid #000000;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ensure the card itself has solid background, not transparent */
+.brutalist-border.brutalist-shadow.apple-card {
+  background: linear-gradient(135deg, #000000 0%, #1d1d1f 50%, #2c2c2e 100%) !important;
+  opacity: 1 !important;
+}
+
+.apple-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.05) 0%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  pointer-events: none;
+}
+
+.apple-card h3,
+.apple-card p,
+.apple-card li,
+.apple-card .text-sm {
+  color: white !important;
+  font-weight: 500;
+}
+
+.apple-card h3 {
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Override default card styles for Apple */
+.apple-card > div > h3,
+.apple-card > div > h4,
+.apple-card > div > p,
+.apple-card > div > ul > li {
+  color: white !important;
+}
+
+/* Override bg-opacity-70 on sub-cards */
+.apple-card .Timeline-module__ah2UrG__subCard.bg-opacity-70 {
+  background-color: rgba(255, 255, 255, 1) !important;
+}
+
+/* Keep sub-experience cards with dark text on white background */
+.apple-card .Timeline-module__ah2UrG__subCard h5,
+.apple-card .Timeline-module__ah2UrG__subCard p,
+.apple-card .Timeline-module__ah2UrG__subCard li {
+  color: black !important;
+}
+
+/* Sub-card content spans should be black, but date badges should stay white */
+.apple-card .Timeline-module__ah2UrG__subCard .px-4 span {
+  color: black !important;
+}
+
+/* Keep date badge text white on black background */
+.apple-card .Timeline-module__ah2UrG__subCard .bg-black {
+  color: white !important;
+  background-color: #000000 !important;
+}
+
+/* Date badge styling */
+.apple-card .bg-black {
+  background-color: #000000 !important;
+}
+
+.apple-card .bg-black .text-white {
+  color: white !important;
+}
+
+/* Hover effect */
+.apple-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Logo styling */
+.apple-card .company-icon {
+  filter: brightness(0) invert(1);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Title styling */
+.apple-title {
+  background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%) !important;
+  color: #000000 !important;
+}

@@ -1,0 +1,98 @@
+/* Cornell University Theme - https://www.cornell.edu */
+
+.cornell-card {
+  background: linear-gradient(135deg, #b31b1b 0%, #8b1515 50%, #6b1010 100%) !important;
+  border-left: 4px solid #b31b1b;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ensure the card itself has solid background, not transparent */
+.brutalist-border.brutalist-shadow.cornell-card {
+  background: linear-gradient(135deg, #b31b1b 0%, #8b1515 50%, #6b1010 100%) !important;
+  opacity: 1 !important;
+}
+
+.cornell-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(179, 27, 27, 0.1) 0%,
+    transparent 50%,
+    rgba(107, 16, 16, 0.1) 100%
+  );
+  pointer-events: none;
+}
+
+.cornell-card h3,
+.cornell-card p,
+.cornell-card li,
+.cornell-card .text-sm {
+  color: white !important;
+  font-weight: 500;
+}
+
+.cornell-card h3 {
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Override default card styles for Cornell */
+.cornell-card > div > h3,
+.cornell-card > div > h4,
+.cornell-card > div > p,
+.cornell-card > div > ul > li {
+  color: white !important;
+}
+
+/* Override bg-opacity-70 on sub-cards */
+.cornell-card .Timeline-module__ah2UrG__subCard.bg-opacity-70 {
+  background-color: rgba(255, 255, 255, 1) !important;
+}
+
+/* Keep sub-experience cards with dark text on white background */
+.cornell-card .Timeline-module__ah2UrG__subCard h5,
+.cornell-card .Timeline-module__ah2UrG__subCard p,
+.cornell-card .Timeline-module__ah2UrG__subCard li {
+  color: black !important;
+}
+
+/* Sub-card content spans should be black, but date badges should stay white */
+.cornell-card .Timeline-module__ah2UrG__subCard .px-4 span {
+  color: black !important;
+}
+
+/* Keep date badge text white on red background */
+.cornell-card .Timeline-module__ah2UrG__subCard .bg-black {
+  color: white !important;
+  background-color: #b31b1b !important;
+}
+
+/* Date badge styling */
+.cornell-card .bg-black {
+  background-color: #b31b1b !important;
+}
+
+.cornell-card .bg-black .text-white {
+  color: white !important;
+}
+
+/* Hover effect */
+.cornell-card:hover {
+  box-shadow: 0 8px 24px rgba(179, 27, 27, 0.3);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Logo styling */
+.cornell-card .company-icon {
+  filter: brightness(0) invert(1);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  border-radius: 8px;
+}

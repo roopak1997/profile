@@ -1,0 +1,104 @@
+/* Dexterity Theme - https://dexterity.ai */
+
+.dexterity-card {
+  background: linear-gradient(135deg, #0066cc 0%, #0052a3 50%, #003d7a 100%) !important;
+  border-left: 4px solid #0066cc;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ensure the card itself has solid background, not transparent */
+.brutalist-border.brutalist-shadow.dexterity-card {
+  background: linear-gradient(135deg, #0066cc 0%, #0052a3 50%, #003d7a 100%) !important;
+  opacity: 1 !important;
+}
+
+.dexterity-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(0, 102, 204, 0.1) 0%,
+    transparent 50%,
+    rgba(0, 61, 122, 0.1) 100%
+  );
+  pointer-events: none;
+}
+
+.dexterity-card h3,
+.dexterity-card p,
+.dexterity-card li,
+.dexterity-card .text-sm {
+  color: white !important;
+  font-weight: 500;
+}
+
+.dexterity-card h3 {
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Override default card styles for Dexterity */
+.dexterity-card > div > h3,
+.dexterity-card > div > h4,
+.dexterity-card > div > p,
+.dexterity-card > div > ul > li {
+  color: white !important;
+}
+
+/* Override bg-opacity-70 on sub-cards */
+.dexterity-card .Timeline-module__ah2UrG__subCard.bg-opacity-70 {
+  background-color: rgba(255, 255, 255, 1) !important;
+}
+
+/* Keep sub-experience cards with dark text on white background */
+.dexterity-card .Timeline-module__ah2UrG__subCard h5,
+.dexterity-card .Timeline-module__ah2UrG__subCard p,
+.dexterity-card .Timeline-module__ah2UrG__subCard li {
+  color: black !important;
+}
+
+/* Sub-card content spans should be black, but date badges should stay white */
+.dexterity-card .Timeline-module__ah2UrG__subCard .px-4 span {
+  color: black !important;
+}
+
+/* Keep date badge text white on blue background */
+.dexterity-card .Timeline-module__ah2UrG__subCard .bg-black {
+  color: white !important;
+  background-color: #0066cc !important;
+}
+
+/* Date badge styling */
+.dexterity-card .bg-black {
+  background-color: #0066cc !important;
+}
+
+.dexterity-card .bg-black .text-white {
+  color: white !important;
+}
+
+/* Hover effect */
+.dexterity-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 102, 204, 0.3);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Logo styling */
+.dexterity-card .company-icon {
+  filter: brightness(0) invert(1);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Title styling */
+.dexterity-title {
+  background: linear-gradient(135deg, #e6f2ff 0%, #ffffff 100%) !important;
+  color: #0066cc !important;
+}

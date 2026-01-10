@@ -1,0 +1,128 @@
+/* ============================================
+   SHARED ANIMATIONS
+   Consolidated from all background components
+   ============================================ */
+
+/* ============================================
+   MOVEMENT ANIMATIONS
+   ============================================ */
+
+/* Default float animation - vertical movement */
+@keyframes float-default {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+/* Slow float with horizontal and vertical movement */
+@keyframes float-slow {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(20px, -30px); }
+}
+
+/* Medium float with horizontal and vertical movement */
+@keyframes float-medium {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-15px, 25px); }
+}
+
+/* Fly animation - combined horizontal and vertical movement */
+@keyframes fly {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(30px, -20px); }
+}
+
+/* Drift animation - horizontal movement only */
+@keyframes drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(30px); }
+}
+
+/* Slide animation - small horizontal movement */
+@keyframes slide {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+
+/* Cloud float - gentle vertical movement */
+@keyframes cloud-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* ============================================
+   OPACITY ANIMATIONS
+   ============================================ */
+
+/* Default pulse - medium opacity range */
+@keyframes pulse-default {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+/* Subtle pulse - low opacity range */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.35; }
+
+}
+
+/* Pulse with scale - combines opacity and size change */
+@keyframes pulse-grow {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.1); opacity: 0.5; }
+}
+
+/* Blink animation - low opacity range */
+@keyframes blink {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.35; }
+}
+
+/* ============================================
+   ROTATION ANIMATIONS
+   ============================================ */
+
+/* Standard rotation - full 360 degree spin */
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   DATA FLOW ANIMATIONS
+   ============================================ */
+
+/* Data flow animation - for stroke-dashoffset */
+@keyframes data-flow {
+  0% { stroke-dashoffset: 1000; }
+  100% { stroke-dashoffset: 0; }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Movement classes */
+.float-default { animation: float-default 6s ease-in-out infinite; }
+.float-slow { animation: float-slow 15s ease-in-out infinite; }
+.float-medium { animation: float-medium 12s ease-in-out infinite; }
+.fly { animation: fly 6s ease-in-out infinite; }
+.drift { animation: drift 10s ease-in-out infinite; }
+.slide { animation: slide 3s ease-in-out infinite; }
+.cloud-float { animation: cloud-float 4s ease-in-out infinite; }
+
+/* Opacity classes */
+.pulse-default { animation: pulse-default 3s ease-in-out infinite; }
+.pulse-subtle { animation: pulse-subtle 8s ease-in-out infinite; }
+.pulse-grow { animation: pulse-grow 2.5s ease-in-out infinite; }
+.blink { animation: blink 2s ease-in-out infinite; }
+
+/* Rotation classes */
+.rotate { animation: rotate 0.5s linear infinite; transform-origin: center; }
+.rotate-slow { animation: rotate 20s linear infinite; transform-origin: center; }
+
+/* Data flow classes */
+.data-flow { 
+  stroke-dasharray: 10 5;
+  animation: data-flow 3s linear infinite;
+}

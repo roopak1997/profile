@@ -1,0 +1,68 @@
+/* MakerZHub Theme - Orange to dark blue gradient */
+.makerzhub-card {
+  background: linear-gradient(135deg, #ff9800 0%, #03324c 100%) !important;
+  border-left: 6px solid #ffa726 !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.makerzhub-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff9800 0%, #03324c 100%);
+}
+
+/* MakerZHub title styling - Poppins font */
+.makerzhub-title {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: normal !important;
+  letter-spacing: 0.01071em !important;
+  line-height: 1.47 !important;
+  transition: all 0.3s ease !important;
+}
+
+.makerzhub-title:hover {
+  color: #ff9800 !important;
+  transform: translateX(4px);
+}
+
+/* Override default card styles for MakerZHub - white text on dark blue */
+.makerzhub-card > div > h3,
+.makerzhub-card > div > h4,
+.makerzhub-card > div > p,
+.makerzhub-card > div > ul > li {
+  color: white !important;
+}
+
+/* Keep sub-experience cards with dark text on white background */
+.makerzhub-card .Timeline-module__ah2UrG__subCard h5,
+.makerzhub-card .Timeline-module__ah2UrG__subCard p,
+.makerzhub-card .Timeline-module__ah2UrG__subCard li {
+  color: black !important;
+}
+
+/* Sub-card content spans should be black, but date badges should stay white */
+.makerzhub-card .Timeline-module__ah2UrG__subCard .px-4 span {
+  color: black !important;
+}
+
+/* Keep date badge text white on black background */
+.makerzhub-card .Timeline-module__ah2UrG__subCard .bg-black {
+  color: white !important;
+}
+
+/* MakerZHub logo - invert for white on dark background */
+.makerzhub-card .company-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* MakerZHub logo specific sizing */
+.makerzhub-title .company-icon {
+  width: auto !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}

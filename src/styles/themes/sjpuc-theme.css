@@ -1,0 +1,57 @@
+/* St. Joseph's Pre-University College Theme */
+/* Brand Colors extracted from https://sjpuc.in */
+
+:root {
+  /* SJPUC Brand Colors */
+  --color-sjpuc-maroon: #770808;
+  --color-sjpuc-blue: #3e50b4;
+  --color-sjpuc-green: #29d18b;
+  --color-sjpuc-gold: #f9a61a;
+  --color-sjpuc-dark-blue: #173772;
+}
+
+/* Background Color Utilities */
+.bg-sjpuc-maroon {
+  background-color: var(--color-sjpuc-maroon);
+}
+
+.bg-sjpuc-blue {
+  background-color: var(--color-sjpuc-blue);
+}
+
+.bg-sjpuc-green {
+  background-color: var(--color-sjpuc-green);
+}
+
+.bg-sjpuc-gold {
+  background-color: var(--color-sjpuc-gold);
+}
+
+/* SJPUC Card Styling */
+.sjpuc-card {
+  background: linear-gradient(135deg, var(--color-sjpuc-blue) 0%, var(--color-sjpuc-green) 100%);
+  position: relative;
+}
+
+/* SJPUC Title Font - Matching website style */
+.sjpuc-title {
+  font-family: 'Copperplate', Georgia, serif !important;
+  font-weight: bold !important;
+  letter-spacing: 1px !important;
+}
+
+/* Icon styling for SJPUC cards */
+.sjpuc-card .company-icon {
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Accent border for SJPUC cards */
+.sjpuc-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-sjpuc-green) 0%, var(--color-sjpuc-gold) 100%);
+}
