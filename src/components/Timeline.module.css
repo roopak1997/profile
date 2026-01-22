@@ -13,6 +13,14 @@
   z-index: 0;
 }
 
+/* Mobile: Move timeline to left side */
+@media (max-width: 768px) {
+  .timelineLine {
+    left: 2rem;
+    transform: none;
+  }
+}
+
 :global(.dark) .timelineLine {
   background-color: #fff !important;
 }
@@ -31,6 +39,14 @@
   flex-direction: row;
   align-items: center;
   justify-content: center;
+}
+
+/* Mobile: Position checkpoint on left side */
+@media (max-width: 768px) {
+  .timelineCheckpoint {
+    left: 2rem;
+    transform: none;
+  }
 }
 
 .timelineDot {
@@ -53,6 +69,15 @@
 
 .timelineDateRight {
   left: calc(100% + 1rem);
+}
+
+/* Mobile: Always position date to the right */
+@media (max-width: 768px) {
+  .timelineDateLeft,
+  .timelineDateRight {
+    left: calc(100% + 1rem);
+    right: auto;
+  }
 }
 
 .subCard {
