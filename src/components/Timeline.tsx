@@ -61,12 +61,12 @@ export default function Timeline({ items }: TimelineProps) {
             <div key={index} className={styles.timelineItem}>
              
               {/* Content Section - separate from timeline and date */}
-              <div className={`flex ${isLeft ? 'flex-row' : 'flex-row-reverse'} items-center gap-16`}>
+              <div className={`flex flex-col md:flex-row ${!isLeft ? 'md:flex-row-reverse' : ''} items-start md:items-center gap-4 md:gap-16`}>
                 {/* Section Label - Company/Institution Name */}
-                <div className={`w-5/12 ${isLeft ? 'text-right pr-8' : 'text-left pl-8'} flex ${isLeft ? 'justify-end' : 'justify-start'} items-start`}>
+                <div className={`w-full md:w-5/12 ${isLeft ? 'md:text-right md:pr-8' : 'md:text-left md:pl-8'} text-left pl-20 md:pl-0 flex ${isLeft ? 'md:justify-end' : 'md:justify-start'} justify-start items-start`}>
                   {item.titleLink ? (
                     <a href={item.titleLink} target="_blank" rel="noopener noreferrer" className="inline-block hover:opacity-80 transition-opacity">
-                      <h3 className={`text-3xl font-bold uppercase brutalist-border bg-white dark:bg-white text-black px-6 py-3 inline-block ${item.titleClass || ''}`}>
+                      <h3 className={`text-xl md:text-3xl font-bold uppercase brutalist-border bg-white dark:bg-white text-black px-3 md:px-6 py-2 md:py-3 inline-block ${item.titleClass || ''}`}>
                         {item.iconImage ? (
                           <img src={item.iconImage} alt={`${item.title} logo`} className="company-icon" />
                         ) : item.icon ? (
@@ -76,7 +76,7 @@ export default function Timeline({ items }: TimelineProps) {
                       </h3>
                     </a>
                   ) : (
-                    <h3 className={`text-3xl font-bold uppercase brutalist-border bg-white dark:bg-white text-black px-6 py-3 inline-block ${item.titleClass || ''}`}>
+                    <h3 className={`text-xl md:text-3xl font-bold uppercase brutalist-border bg-white dark:bg-white text-black px-3 md:px-6 py-2 md:py-3 inline-block ${item.titleClass || ''}`}>
                       {item.iconImage ? (
                         <img src={item.iconImage} alt={`${item.title} logo`} className="company-icon" />
                       ) : item.icon ? (
@@ -88,19 +88,19 @@ export default function Timeline({ items }: TimelineProps) {
                 </div>
 
                 {/* Content Card */}
-                <div className="w-7/12">
-                  <div className={`brutalist-border brutalist-shadow ${item.customClass || item.color} p-6 relative text-black`}>
+                <div className="w-full md:w-7/12 pl-0 md:pl-0">
+                  <div className={`brutalist-border brutalist-shadow ${item.customClass || item.color} p-4 md:p-6 relative text-black`}>
                     <div className="relative z-10">
-                      <p className="text-lg font-bold mb-4">{item.subtitle}</p>
+                      <p className="text-base md:text-lg font-bold mb-3 md:mb-4">{item.subtitle}</p>
                       {item.location && (
-                        <p className="text-sm font-bold mb-4">{item.location}</p>
+                        <p className="text-xs md:text-sm font-bold mb-3 md:mb-4">{item.location}</p>
                       )}
                       {item.description.length > 0 && (
                         <ul className="space-y-2 mb-4">
                           {item.description.map((desc, i) => (
                             <li key={i} className="flex items-start">
                               <span className="mr-2 font-bold">•</span>
-                              <span className="text-sm">{desc}</span>
+                              <span className="text-xs md:text-sm">{desc}</span>
                             </li>
                           ))}
                         </ul>
@@ -116,12 +116,12 @@ export default function Timeline({ items }: TimelineProps) {
                             return (
                               <div
                                 key={subIndex}
-                                className={`${styles.subCard} brutalist-border bg-white bg-opacity-70 ml-4`}
+                                className={`${styles.subCard} brutalist-border bg-white bg-opacity-70 ml-2 md:ml-4`}
                               >
                                 {/* Clickable header */}
                                 <button
                                   onClick={() => toggleSubExperience(index, subIndex)}
-                                  className="w-full p-4 text-left hover:bg-gray-100 transition-colors"
+                                  className="w-full p-3 md:p-4 text-left hover:bg-gray-100 transition-colors"
                                 >
                                   <div className="flex justify-between items-start">
                                     <div className="flex items-start gap-2 flex-1">
@@ -137,12 +137,12 @@ export default function Timeline({ items }: TimelineProps) {
                                             className="hover:underline"
                                             onClick={(e) => e.stopPropagation()}
                                           >
-                                            <h5 className="text-lg font-bold uppercase">{subExp.title}</h5>
+                                            <h5 className="text-sm md:text-lg font-bold uppercase">{subExp.title}</h5>
                                           </a>
                                         ) : (
-                                          <h5 className="text-lg font-bold uppercase">{subExp.title}</h5>
+                                          <h5 className="text-sm md:text-lg font-bold uppercase">{subExp.title}</h5>
                                         )}
-                                        <p className="text-sm font-bold mt-1">{subExp.subtitle}</p>
+                                        <p className="text-xs md:text-sm font-bold mt-1">{subExp.subtitle}</p>
                                       </div>
                                     </div>
                                     <span className="text-xs font-bold bg-black text-white px-2 py-1 ml-2">

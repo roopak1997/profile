@@ -302,24 +302,24 @@ export default function Home() {
       <DarkModeToggle />
       <PageBackground />
       {/* Hero Section */}
-      <section className="min-h-screen flex items-center justify-center p-8 relative overflow-hidden">
+      <section className="min-h-screen flex items-center justify-center p-4 md:p-8 relative overflow-hidden">
         <HeroBackground />
         <div className="max-w-4xl w-full relative z-15">
-          <div className="brutalist-border brutalist-shadow-lg bg-white dark:bg-white text-black p-12 mb-8">
-            <h1 className="text-6xl md:text-8xl font-bold mb-6 uppercase tracking-tight text-black">
+          <div className="brutalist-border brutalist-shadow-lg bg-white dark:bg-white text-black p-6 md:p-12 mb-8">
+            <h1 className="text-4xl md:text-6xl lg:text-8xl font-bold mb-4 md:mb-6 uppercase tracking-tight text-black">
               ROOPAK
               <br />
               SRINIVASAN
             </h1>
-            <p className="text-xl md:text-2xl mb-8 font-bold text-black">
+            <p className="text-lg md:text-xl lg:text-2xl mb-6 md:mb-8 font-bold text-black">
               SOFTWARE ENGINEER & DEVELOPER
             </p>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap gap-3 md:gap-4">
               <a
                 href="https://linkedin.com/in/roopak-srinivasan"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brutalist-button bg-neon-magenta text-black px-6 py-3 font-bold uppercase inline-block"
+                className="brutalist-button bg-neon-magenta text-black px-4 md:px-6 py-2 md:py-3 text-sm md:text-base font-bold uppercase inline-block"
               >
                 LINKEDIN
               </a>
@@ -327,7 +327,7 @@ export default function Home() {
                 href="https://github.com/roopak1997"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="brutalist-button bg-neon-yellow text-black px-6 py-3 font-bold uppercase inline-block"
+                className="brutalist-button bg-neon-yellow text-black px-4 md:px-6 py-2 md:py-3 text-sm md:text-base font-bold uppercase inline-block"
               >
                 GITHUB
               </a>
@@ -335,24 +335,24 @@ export default function Home() {
           </div>
 
           {/* Skills Section */}
-          <div className="brutalist-border brutalist-shadow bg-white dark:bg-white text-black p-8">
-            <h2 className="text-3xl font-bold mb-4 uppercase text-black">SKILLS</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="brutalist-border brutalist-shadow bg-white dark:bg-white text-black p-4 md:p-8">
+            <h2 className="text-2xl md:text-3xl font-bold mb-3 md:mb-4 uppercase text-black">SKILLS</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
               <div>
-                <h3 className="font-bold mb-2">LANGUAGES:</h3>
-                <p className="text-sm">Python, JavaScript, TypeScript, Java, SQL, Bash</p>
+                <h3 className="font-bold mb-1 md:mb-2 text-sm md:text-base">LANGUAGES:</h3>
+                <p className="text-xs md:text-sm">Python, JavaScript, TypeScript, Java, SQL, Bash</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">FRAMEWORKS:</h3>
-                <p className="text-sm">Django, Flask, NodeJS, FastAPI, React, NextJS, Vue</p>
+                <h3 className="font-bold mb-1 md:mb-2 text-sm md:text-base">FRAMEWORKS:</h3>
+                <p className="text-xs md:text-sm">Django, Flask, NodeJS, FastAPI, React, NextJS, Vue</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">TOOLS:</h3>
-                <p className="text-sm">Git, Oracle Data Integrator, Tableau, CyberArk, Jira, Jenkins</p>
+                <h3 className="font-bold mb-1 md:mb-2 text-sm md:text-base">TOOLS:</h3>
+                <p className="text-xs md:text-sm">Git, Oracle Data Integrator, Tableau, CyberArk, Jira, Jenkins</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">PLATFORMS:</h3>
-                <p className="text-sm">AWS, GCP, Docker, Firebase, Linux, Kubernetes</p>
+                <h3 className="font-bold mb-1 md:mb-2 text-sm md:text-base">PLATFORMS:</h3>
+                <p className="text-xs md:text-sm">AWS, GCP, Docker, Firebase, Linux, Kubernetes</p>
               </div>
             </div>
           </div>
@@ -360,16 +360,16 @@ export default function Home() {
       </section>
 
       {/* Combined Timeline */}
-      <section className="py-20 px-8 relative z-10">
+      <section className="py-12 md:py-20 px-4 md:px-8 relative z-10">
         <div className="max-w-6xl mx-auto">
           <Timeline items={timelineItems} />
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-12 px-8 bg-neon-cyan relative z-10">
+      <footer className="py-8 md:py-12 px-4 md:px-8 bg-neon-cyan relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-xl font-bold mb-4 text-black">LET&apos;S BUILD SOMETHING TOGETHER</p>
+          <p className="text-lg md:text-xl font-bold mb-3 md:mb-4 text-black">LET&apos;S BUILD SOMETHING TOGETHER</p>
           <div className="flex justify-center gap-4 flex-wrap">
           </div>
         </div>
